@@ -29,6 +29,7 @@ Battle Report
 [[images/battle_report.png]]
 
 Flow Chart
+
 [[images/flow_chart.png]]
 
 **User interface**
