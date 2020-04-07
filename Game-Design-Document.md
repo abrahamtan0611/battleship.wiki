@@ -28,6 +28,8 @@ User Interface(Player Turn)
 Battle Report
 [[images/battle_report.png]]
 
+Flow Chart
+[[images/flow_chart.png]]
 **User interface**
 
 As expected of a game developed for Nintendo, it still retains a high quality graphics despite its early released in the early 1990's. Furthermore, the simple and easy to understand user interface also allow players to focus on their gameplay rather than the controls and the result screen that appears at the end of each stage also clearly displayed the player's performance of that particular stage. 
