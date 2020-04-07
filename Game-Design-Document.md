@@ -15,7 +15,10 @@ Group 2, 4pm-6pm
 Battleship game is a two-player game which is played on ruled grids where both of the players' ships are marked and concealed from each other. Both players take turns in calling shots at each other's ships which serves the main purpose of the game that is to knock down the opponent's ships. 
 
 **Game screens and flow**
+
 [[images/main_menu.png]]
+
+
 **User interface**
 
 As expected of a game developed for Nintendo, it still retains a high quality graphics despite its early released in the early 1990's. Furthermore, the simple and easy to understand user interface also allow players to focus on their gameplay rather than the controls and the result screen that appears at the end of each stage also clearly displayed the player's performance of that particular stage. 
