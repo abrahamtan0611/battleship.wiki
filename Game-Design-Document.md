@@ -5,3 +5,5 @@ Testing
 Game Overview
 
 Rules
+
+Team and Title Details
