@@ -11,6 +11,7 @@ Group 2, 4pm-6pm
 **Game Title:** Battleship Game
 
 **Overview of the gameplay**
+
 Battleship game is a two-player game which is played on ruled grids where both of the players' ships are marked and concealed from each other. Both players take turns in calling shots at each other's ships which serves the main purpose of the game that is to knock down the opponent's ships. 
 
 **Game screens and flow**
