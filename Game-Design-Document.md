@@ -16,8 +16,9 @@ Battleship game is a two-player game which is played on ruled grids where both o
 
 **Game screens and flow**
 
-[[images/main_menu.png]]
+[[images/cpu_turn.png]]
 
+testing
 
 **User interface**
 
