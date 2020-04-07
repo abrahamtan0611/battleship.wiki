@@ -1,9 +1,17 @@
-Welcome to the battleship wiki!
+**Team and Title Details**
+**Team Members:**
+1. Abraham Tan Chiun Wu
+2. Didier Luther Ho Chih-Yuan
+3. Diana Lim Khai Hwai 101214129
 
-Testing
+**Game Title:** Battleship Game
 
-Game Overview
+**Overview of the gameplay**
 
-Rules
+**Game screens and flow**
 
-Team and Title Details
+**User interface**
+
+**Gameplay**
+
+**Assets**
