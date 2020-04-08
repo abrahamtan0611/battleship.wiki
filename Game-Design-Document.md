@@ -49,3 +49,5 @@ There are six ships in battleship game.
 The number of squares that each ship has determines the amount of grids each of them occupies. However, both players fleet of ships are concealed from each other. Hence, each player need to take a guess of the location of the opponent's ship. The winner of the game will go to the player whose number of ships  destroyed are the least. 
 
 **Assets**
+1. Sound effect
+2. Images
